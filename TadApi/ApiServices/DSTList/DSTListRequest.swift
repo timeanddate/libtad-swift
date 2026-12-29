@@ -23,7 +23,7 @@ public class DSTListRequest: RequestObject {
     /// - Note: The service does not restrict the years for which information can be queried. However, for years before 1970, the database does not cover all countries completely (this affects e.g. Australia, Canada and the United States of America).
     public var year: Int?
 
-    /// Specify the country for which you want to retrieve information for in as an ISO3166-1-alpha-2 country code. If unspecified, information for all countries will be returned.
+    /// Specify the country for which you want to retrieve information as an ISO3166-1-alpha-2 country code. If unspecified, information for all countries will be returned.
     ///     - Specifying this parameter automatically sets the parameter `onlydst` to 0.
     public var country: String?
 

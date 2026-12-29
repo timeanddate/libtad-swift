@@ -28,7 +28,7 @@ public class DSTListService: BaseService {
      var dstListService = DSTListService(accessKey: "[YOUR_ACCESS_KEY]", secretKey:"[YOUR_SECRET_KEY]")
      var dstListRequest = DSTListRequest()
      dstListRequest.year = 2020
-     dstListService.getDSTListInfo(request:dstListRequest) { (result, error) in }
+     dstListService.getDSTList(request:dstListRequest) { (result, error) in }
      ~~~
      */
     public func getDSTList(request: DSTListRequest, completionHandler:  @escaping(_ result: DSTListResponse?, _ error: ServiceErrors?) -> Void) {

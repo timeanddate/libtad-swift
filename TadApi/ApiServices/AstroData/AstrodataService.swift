@@ -20,7 +20,7 @@ public class AstrodataService: BaseService {
      - Parameters:
         - request: AstrodataRequest object
      - Returns:
-        - Astro Data Respomse: ` AstroDataResponse`
+        - Astro Data Response: ` AstroDataResponse`
         - Service Errors
      
      ~~~

@@ -8,7 +8,7 @@
 
 import Foundation
 
-/// Service call for TimeServce API
+/// Service call for TimeService API
 /// The timeservice service can be used to retrieve the current time in one or more places. Additionally, information about time zones and related changes and the time of sunrise and sunset can be queried.
 /// - SeeAlso: [timeservice – Retrieve Current Time for Place] (https://services.timeanddate.com/api/doc/v3/srv-timeservice.html)
 public class TimeService: BaseService {
@@ -23,10 +23,10 @@ public class TimeService: BaseService {
         - Service Errors
      
      ~~~
-     var timeService = TimeServce(accessKey: "[YOUR_ACCESS_KEY]", secretKey:"[YOUR_SECRET_KEY]")
+     var timeService = TimeService(accessKey: "[YOUR_ACCESS_KEY]", secretKey:"[YOUR_SECRET_KEY]")
      var timeRequest = TimeRequest()
      timeRequest.placeId = "norway/oslo"
-     timeService.getPLacesInfo(request:timeRequest) { (result, error) in }
+     timeService.getCurrentTime(request:timeRequest) { (result, error) in }
      ~~~
      */
     public func getCurrentTime(request: TimeRequest, completionHandler:  @escaping(_ result: TimeResponse?, _ error: ServiceErrors?) -> Void) {

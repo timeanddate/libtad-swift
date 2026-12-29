@@ -17,7 +17,7 @@ import Foundation
 ///~~~
 public class TimeRequest: RequestObject {
 
-    /// Specify the ID of the location you would like to get the current time from. To retrieve the time for multiple places, the corresponding IDs can either be specified as a comma separated list, or by supplying the parameter multiple times (or any combination). There is a limit of maximum 25 locations per requests.
+    /// Specify the ID of the location you would like to get the current time from. To retrieve the time for multiple places, the corresponding IDs can either be specified as a comma separated list, or by supplying the parameter multiple times (or any combination). There is a limit of maximum 25 locations per request.
     /// - Precondition: placeid parameter must be specified
     /// - Note:  It is also possible to specify coordinates or IATA/ICAO codes for airports, see the documentation for the type Location Id for detailed information.
     public var placeId: String!
@@ -29,7 +29,7 @@ public class TimeRequest: RequestObject {
     /// Return longitude and latitude for the geo object.
     public var geo: Bool = true
 
-    /// The preferred language for the esponses. An error will be raised if the language code cannot be recognized. In case the text for a specific event cannot be retrieved in the requested language it will be returned in English instead. This is also the default language.
+    /// The preferred language for the responses. An error will be raised if the language code cannot be recognized. In case the text for a specific event cannot be retrieved in the requested language it will be returned in English instead. This is also the default language.
     /// - Note: Due to technical limitations, time zone names cannot be translated at the moment.
     public var lang: String = Constants.DefaultLanguage
 

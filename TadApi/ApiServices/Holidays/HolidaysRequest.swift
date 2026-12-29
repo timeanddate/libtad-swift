@@ -18,7 +18,7 @@ import Foundation
 ///~~~
 public class HolidaysRequest: RequestObject {
 
-    /// Specify the country for which you would like to retrieve the list of holidays. A states ISO code can also be used when applicable (see a countrys state support on Holidays by Country)
+    /// Specify the country for which you would like to retrieve the list of holidays. A state's ISO code can also be used when applicable (see a country's state support on Holidays by Country)
     ///     - The additional code fun can be used to retrieve fun holidays.
     ///     - The additional code _all_ can be used to retrieve holidays for all countries. When you use _all_ the cost of the request will be the number of countries returned, instead of 1.
     public var country: String!
@@ -34,14 +34,14 @@ public class HolidaysRequest: RequestObject {
 
     /// Holiday types which should be returned. To combine multiple types, either separate them with commas or repeat the parameter with a different value. A negation can be expressed by prefixing the value with a tilde (~) character. Values are combined in the order they are supplied.
     ///
-    /// When the country parameter is a states ISO code then this parameter must include countrydefault to get valid result since the default value does not include local/state holidays
+    /// When the country parameter is a state's ISO code then this parameter must include countrydefault to get valid result since the default value does not include local/state holidays
     public var includeTypes: [HolidayTypes]?
     public var excludeTypes: [HolidayTypes]?
 
     /// Add time zone information under the date object.
     public var tz: Bool = true
 
-    /// AAdds verbose time specification to all ISO 8601 time stamps.
+    /// Adds verbose time specification to all ISO 8601 time stamps.
     public var verbosetime: Bool = false
 
 }

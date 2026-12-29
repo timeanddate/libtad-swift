@@ -25,7 +25,7 @@ public class PlacesService: BaseService {
      ~~~
      var placesService = PlacesService(accessKey: "[YOUR_ACCESS_KEY]", secretKey:"[YOUR_SECRET_KEY]")
      var placeRequest = PlacesRequest()
-     placesService.getPLacesInfo(request:placeRequest) { (result, error) in }
+     placesService.getPlaces(request:placeRequest) { (result, error) in }
      ~~~
      */
     public func getPlaces(request: PlacesRequest, completionHandler:  @escaping(_ result: PlacesResponse?, _ error: ServiceErrors?) -> Void) {

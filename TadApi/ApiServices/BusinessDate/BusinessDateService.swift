@@ -8,7 +8,7 @@
 
 import Foundation
 
-/// Service class for Astronomy APi Calls
+/// Service class for Business Date APi Calls
 ///
 /// - SeeAlso: [Business Date Service] (https://services.timeanddate.com/api/doc/v3/srv-businessdate.html)
 ///
@@ -28,7 +28,7 @@ public class BusinessDateService: BaseService {
      var businessDateRequest = BusinessDateRequest()
      businessDateRequest.placeId = "norway/Oslo"
      businessDateRequest.country = "no"
-     businessDateService.getBusinessDateInfo(request:businessDateRequest) { (result, error) in }
+     businessDateService.calculateBusinessDate(request:businessDateRequest) { (result, error) in }
      ~~~
      */
     public func calculateBusinessDate(request: BusinessDateRequest, completionHandler:  @escaping(_ result: BusinessDateResponse?, _ error: ServiceErrors?) -> Void) {

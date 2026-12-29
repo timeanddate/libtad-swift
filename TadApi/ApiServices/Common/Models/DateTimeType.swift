@@ -21,7 +21,7 @@ public struct DateTimeType: Codable {
         ///     1 Type: Integer
         public let hour: Int?
 
-        /// The minut component of the time stamp.
+        /// The minute component of the time stamp.
         ///
         ///     1 Type: Integer
         public let minute: Int?

@@ -14,7 +14,7 @@ public struct AstronomyDay: Codable {
     /// Date for the current information.
     public let date: Date?
 
-    /// Length of this day (time between sunrise and sunset). If the sun is not up on this day, 00:00:00 will reported. If the sun does not set on this day, the value will read 24:00:00.
+    /// Length of this day (time between sunrise and sunset). If the sun is not up on this day, 00:00:00 will be reported. If the sun does not set on this day, the value will read 24:00:00.
     ///     - Attribute only applies for the sun object and if requested.
     public let daylength: String?
 
