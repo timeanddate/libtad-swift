@@ -24,7 +24,7 @@ public class ConvertTimeRequest: RequestObject {
     /// Specify the ID of the location for which the supplied time stamp corresponds. If the time stamp is in UTC, use the location id 1440 (or /utc).
     public var fromPlaceId: String!
 
-    /// Specify the ID of the location(s) for which the time stamp should be converted. You can supply multiple locations by either providing them as comma separated list, or by repeating the parameter multiple times. There is a limit of maximum 25 locations per requests.
+    /// Specify the ID of the location(s) for which the time stamp should be converted. You can supply multiple locations by either providing them as comma separated list, or by repeating the parameter multiple times. There is a limit of maximum 25 locations per request.
     public var toPlaceId: String?
 
     /// Year component of the time stamp.

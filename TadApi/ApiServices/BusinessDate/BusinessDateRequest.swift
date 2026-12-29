@@ -48,7 +48,7 @@ public class BusinessDateRequest: RequestObject {
     /// - Type: Integer/Array of integers
     /// - Example: 10,20
     ///
-    /// - Note: The parameter will be sorted in ascending order (e.g. if the values 30,20,10 is passed it will be sorted to 10,20,30). There is a limit of maximum 10 values per requests.
+    /// - Note: The parameter will be sorted in ascending order (e.g. if the values 30,20,10 are passed it will be sorted to 10,20,30). There is a limit of maximum 10 values per request.
     public var days: Int = 1
 
     /// Specify whether the result should be calculated by including instead of excluding the days.

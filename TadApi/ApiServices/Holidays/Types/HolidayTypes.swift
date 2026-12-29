@@ -8,7 +8,7 @@
 
 import Foundation
 
-///Holday Types
+///Holiday Types
 /// - SeeAlso: [Holiday Types](https://services.timeanddate.com/api/doc/v3/type-holidaytype.html)
 public struct HolidayTypes: OptionSet, Sequence {
 
@@ -18,7 +18,7 @@ public struct HolidayTypes: OptionSet, Sequence {
 
     public let rawValue: Int
 
-    /// Combinations of all known types (except fun.
+    /// Combinations of all known types (except fun).
     static let all = HolidayTypes(rawValue: 1 << 0)
 
     /// Default holiday set: federal, federallocal, obs1, weekday.
@@ -56,7 +56,7 @@ public struct HolidayTypes: OptionSet, Sequence {
     /// Religious holidays, not covered by other types.
     static let otherreligion = HolidayTypes(rawValue: 1 << 11)
 
-    /// Some countries (e.g. Sweden) have days which are de facto treted as official holidays, even if there's no legal regulation.
+    /// Some countries (e.g. Sweden) have days which are de facto treated as official holidays, even if there's no legal regulation.
     static let defacto = HolidayTypes(rawValue: 1 << 12)
 
     /// Federal/national holidays.
@@ -88,7 +88,7 @@ public struct HolidayTypes: OptionSet, Sequence {
 
     /// Optional holiday.
     ///
-    /// Employment and holiday laws in certain countries allow employees to choose a limited number of holidays from a list of holidays. Some employees may choose to take the day off on these day, however, most offices and businesses remain open.
+    /// Employment and holiday laws in certain countries allow employees to choose a limited number of holidays from a list of holidays. Some employees may choose to take the day off on these days, however, most offices and businesses remain open.
     static let optional = HolidayTypes(rawValue: 1 << 21)
 
     /// Normal working days.

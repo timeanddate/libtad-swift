@@ -14,7 +14,7 @@ import Foundation
 /// National/Federal holidays and observances
 public enum HolidayNationalTypes: String {
 
-    /// Some countries (e.g. Sweden) have days which are de facto treted as official holidays, even if there's no legal regulation.
+    /// Some countries (e.g. Sweden) have days which are de facto treated as official holidays, even if there's no legal regulation.
     case defacto = "defacto"
 
     /// Federal/national holidays.
@@ -46,7 +46,7 @@ public enum HolidayNationalTypes: String {
 
     /// Optional holiday.
     ///
-    /// Employment and holiday laws in certain countries allow employees to choose a limited number of holidays from a list of holidays. Some employees may choose to take the day off on these day, however, most offices and businesses remain open.
+    /// Employment and holiday laws in certain countries allow employees to choose a limited number of holidays from a list of holidays. Some employees may choose to take the day off on these days, however, most offices and businesses remain open.
     case optional = "optional"
 
     /// Normal working days.

@@ -8,7 +8,7 @@
 
 import Foundation
 
-/// Service class for Busimess Duration Api calls
+/// Service class for Business Duration Api calls
 /// - SeeAlso: [Business Duration Service] (https://services.timeanddate.com/api/doc/v3/srv-businessduration.html)
 public class BusinessDurationService: BaseService {
 

@@ -7,11 +7,11 @@
 
 import Foundation
 
-/// Time Service Resőponse
+/// Time Service Response
 /// - SeeAlso: [timeservice – Retrieve Current Time for Place] (https://services.timeanddate.com/api/doc/v3/srv-timeservice.html)
 public class TimeResponse: BaseResponse {
 
-        /// This element contains the response data. Iit is modeled as an array of objects with the same content.
+        /// This element contains the response data. It is modeled as an array of objects with the same content.
         ///
         ///     1 Type: Array of LocationType
         public let locations: [LocationType]?

@@ -17,7 +17,7 @@ public class AstronomyService: BaseService {
      - Parameters:
      - request: AstronomyRequest object
      - Returns:
-     - Astronomy Data Respomse: AstronomyDataResponse
+     - Astronomy Data Response: AstronomyDataResponse
      - Service Errors
      
      ~~~

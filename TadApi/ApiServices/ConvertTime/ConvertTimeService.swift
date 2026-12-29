@@ -27,7 +27,7 @@ public class ConvertTimeService: BaseService {
      convertTimeRequest.fromPlaceId = "mozambique/maputo"
      convertTimeRequest.toPlaceId = "norway/oslo"
      convertTimeRequest.isoTimeStamp = "2020-06-02T11:09:49"
-     convertTimeService.getConvertTimeInfo(request:astrodatRequest) { (result, error) in }
+     convertTimeService.convertTime(request:convertTimeRequest) { (result, error) in }
      ~~~
      */
     public func convertTime(request: ConvertTimeRequest, completionHandler:  @escaping(_ result: ConvertTimeResponse?, _ error: ServiceErrors?) -> Void) {

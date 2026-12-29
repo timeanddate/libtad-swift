@@ -12,7 +12,7 @@ import Foundation
 /// More info: [Available Holiday Types and Descriptions] (https://services.timeanddate.com/api/doc/v3/type-holidaytype.html)
 public enum HolidayTypesOld: String {
 
-    /// Combinations of all known types (except fun.
+    /// Combinations of all known types (except fun).
     case all = "all"
 
     /// Default holiday set: federal, federallocal, obs1, weekday.

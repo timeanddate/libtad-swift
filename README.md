@@ -16,7 +16,7 @@ Use our API Services to tap into timeanddate.com's databases and integrate our d
 - [places – Retrieve List of Available Places](https://dev.timeanddate.com/docs/places).
 - [timeservice – Retrieve Current Time for Place](https://dev.timeanddate.com/docs/time/).
 
-The requests created by this library use the an expiry date, 60s from creation. 
+The requests created by this library use an expiry date, 60s from creation. 
 
 ## Requirements
 
@@ -24,7 +24,7 @@ The requests created by this library use the an expiry date, 60s from creation.
 - Xcode 11+
 - Swift 5.1+
 
-## Instalation
+## Installation
 
 ### Carthage
 
@@ -36,7 +36,7 @@ github "TimeAndDate/TadApi"
 
 ### Cocoapods
 
-[CocoaPods](https://cocoapods.org) a popular dependency manager. Using the command `pod 'libtad-swift', '~> 1.0'` to add this library to your podfile.
+[CocoaPods](https://cocoapods.org) is a popular dependency manager. Use the command `pod 'libtad-swift', '~> 1.0'` to add this library to your podfile.
 
 ## Usage
 
